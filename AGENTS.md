@@ -1,9 +1,9 @@
 # AGENTS.md — research
 
 Reglas de este repo para cualquier agente (Claude, Codex, Grok, Kimi, GLM). `CLAUDE.md` es un
-symlink a este fichero: no hay un segundo fichero de instrucciones. Las reglas globales y el mapa
-de ficheros viven en `~/.agency/rules/core.md`; aquí va solo lo propio de este repo. El estado del
-producto va en `CONTEXT.md` y el trabajo en curso en `PLAN.md`, nunca aquí.
+symlink a este fichero: no hay un segundo fichero de instrucciones. Aquí va solo lo propio de este
+repo: las reglas generales ya las lleva cada agente. El estado del producto va en `CONTEXT.md` y
+el trabajo en curso en `PLAN.md`, nunca aquí.
 
 ## Qué es
 Hub público de investigación y notas (IA, LLMs, inferencia local, finetuning, robótica) que además
